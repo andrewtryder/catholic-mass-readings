@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/andrewtryder/catholic-mass-readings/compare/v1.0.2...v1.0.3) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update vulnerable documentation dependency ([#104](https://github.com/andrewtryder/catholic-mass-readings/issues/104)) ([98c245d](https://github.com/andrewtryder/catholic-mass-readings/commit/98c245d3de3ca3cc32397fd9fe7a729decf2b67c))
+
 ## [1.0.2](https://github.com/andrewtryder/catholic-mass-readings/compare/v1.0.1...v1.0.2) (2026-11-25)
 
 
